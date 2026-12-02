@@ -95,15 +95,15 @@ function checkout_for_paypal_custom_column($column, $post_id) {
             break;
         case 'membership' :
             $is_membership = get_post_meta($post_id, '_is_membership_order', true);
-            if ($is_membership == '1') {
+            if (isset($is_membership) && $is_membership == '1') {
                 echo '<span style="color:green;font-weight:bold;">' . __('Yes', 'checkout-for-paypal') . '</span>';
             } else {
-                echo '&#8212;';
+                echo '';
             }
             break;
         case 'user_id' :
             $user_id = get_post_meta($post_id, '_user_id', true);
-            if (!empty($user_id)) {
+            if (isset($user_id) && !empty($user_id)) {
                 $user = get_userdata($user_id);
                 if ($user) {
                     echo '<a href="' . esc_url(get_edit_user_link($user_id)) . '">' . esc_html($user_id) . ' (' . esc_html($user->user_login) . ')</a>';
@@ -111,7 +111,7 @@ function checkout_for_paypal_custom_column($column, $post_id) {
                     echo esc_html($user_id);
                 }
             } else {
-                echo '&#8212;';
+                echo '';
             }
             break;
         case 'mc_gross' :

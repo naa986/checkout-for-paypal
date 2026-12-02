@@ -34,10 +34,18 @@ function checkout_for_paypal_display_addons_menu()
     $addon_3 = array(
         'name' => 'Order Export',
         'thumbnail' => CHECKOUT_FOR_PAYPAL_URL.'/addons/images/checkout-for-paypal-order-export.png',
-        'description' => 'Export Checkout for PayPal orders',
+        'description' => 'Export orders to a CSV file',
         'page_url' => 'https://noorsplugin.com/checkout-for-paypal-order-export/',
     );
     array_push($addons_data, $addon_3);
+    
+    $addon_4 = array(
+        'name' => 'Member Export',
+        'thumbnail' => CHECKOUT_FOR_PAYPAL_URL.'/addons/images/checkout-for-paypal-member-export.png',
+        'description' => 'Export members to a CSV file',
+        'page_url' => 'https://noorsplugin.com/checkout-for-paypal-member-export/',
+    );
+    array_push($addons_data, $addon_4);
     
     //Display the list
     foreach ($addons_data as $addon) {

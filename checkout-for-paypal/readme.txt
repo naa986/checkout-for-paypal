@@ -4,7 +4,7 @@ Donate link: https://noorsplugin.com/
 Tags: paypal, membership, user, ecommerce, login
 Requires at least: 5.5
 Tested up to: 7.1
-Stable tag: 1.0.50
+Stable tag: 1.0.51
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -21,6 +21,7 @@ It gives you everything you need whether you want to add a simple PayPal Buy Now
 * [Variable Price](https://noorsplugin.com/how-to-add-a-price-field-to-a-paypal-button/)
 * [Contact Form 7 Integration](https://noorsplugin.com/checkout-for-paypal-integration-with-contact-form-7/)
 * [Order Export](https://noorsplugin.com/checkout-for-paypal-order-export/)
+* [Member Export](https://noorsplugin.com/checkout-for-paypal-member-export/)
 
 === PayPal Checkout & Credit Cards ===
 
@@ -123,6 +124,9 @@ When creating a membership product, you can set a duration. Once a member's dura
 none
 
 == Changelog ==
+
+= 1.0.51 =
+* Improvements to orders table.
 
 = 1.0.50 =
 * Added membership system.
